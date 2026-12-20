@@ -43,6 +43,8 @@ The brokers: [Alpaca](https://brackfast.io/docs/alpaca.html) and [Interactive Br
 
 ## About this repository
 
+[![The launch video of Brackfast Charts on YouTube (2 minutes)](charts/img/00-video.png)](https://youtu.be/6VRtVRtm9zE)
+
 Brackfast's front page on GitHub. The download, the user guide and the FAQ are on [brackfast.io](https://brackfast.io).
 **The code of Brackfast Charts is not public:** it is proprietary software under its beta license. The code that is:
 the Brackfast Gateway (open source, MIT), below.
