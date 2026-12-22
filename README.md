@@ -6,7 +6,9 @@ Trading software for discretionary daytraders, with Alpaca or Interactive Broker
 
 **Find the day. Replay it. Trade it.**
 
-A charting program for Windows and Linux.
+A charting program for Windows and Linux. Free beta, on paper accounts.
+
+### [Download Brackfast Charts on brackfast.io](https://brackfast.io)
 
 - **Find the day:** a historic screener runs your screen over a past period and lists every day a symbol passed it,
   and at what minute.
@@ -14,9 +16,9 @@ A charting program for Windows and Linux.
   to the replay's clock only.
 - **Trade it:** brackets and orders from the chart, on a paper account.
 
-![The historic screener: symbol-days that passed a gap screen](charts/img/07-history.png)
+![A gap day in replay: 1m, 1D and 15m charts of the same symbol, news up to the replay's clock](charts/img/00-replay.png)
 
-![A day in replay](charts/img/09-replay.png)
+![The historic screener: the symbol-days that passed a gap screen, Sep to Nov](charts/img/00-screener.png)
 
 ### The beta
 
