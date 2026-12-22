@@ -8,7 +8,7 @@ Trading software for discretionary daytraders, with Alpaca or Interactive Broker
 
 A charting program for Windows and Linux. Free beta, on paper accounts.
 
-### [Download Brackfast Charts on brackfast.io](https://brackfast.io)
+### [Download Brackfast Charts on brackfast.io](https://brackfast.io/download.html)
 
 - **Find the day:** a historic screener runs your screen over a past period and lists every day a symbol passed it,
   and at what minute.
@@ -24,7 +24,7 @@ A charting program for Windows and Linux. Free beta, on paper accounts.
 
 The beta is free and works with **paper accounts only**: no order goes to a real-money account.
 
-**Download:** [brackfast.io](https://brackfast.io), against an e-mail address.
+**Download:** [brackfast.io](https://brackfast.io/download.html), no sign-up needed.
 
 ### User guide
 
